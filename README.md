@@ -12,13 +12,15 @@
 
 Arduino Mega tabanlı akıllı sera devresini 3D ortamda inceleyen, devre analizi ve fizik simülasyonu sunan eğitim laboratuvarı.
 
-## Proje Görselleri
+## Oyun / Uygulama Görselleri
 
-<p align="center">
-  <img src="docs/gorsel-1-hero.png" alt="Enes-Circuit 3D: Akıllı Sera Otomasyon Laboratuvarı tanıtım görseli" width="32%" />
-  <img src="docs/gorsel-2-ozellikler.png" alt="Enes-Circuit 3D: Akıllı Sera Otomasyon Laboratuvarı özellik görseli" width="32%" />
-  <img src="docs/gorsel-3-mimari.png" alt="Enes-Circuit 3D: Akıllı Sera Otomasyon Laboratuvarı mimari görseli" width="32%" />
-</p>
+| Genel laboratuvar görünümü | Sera ortamı ve simülasyon paneli |
+|---|---|
+| ![Genel laboratuvar görünümü](docs/ekran-1-genel.png) | ![Sera ortamı ve simülasyon paneli](docs/ekran-2-simulasyon.png) |
+
+| Arduino IDE ve seri port görünümü | Kablolama ve devre analiz görünümü |
+|---|---|
+| ![Arduino IDE ve seri port görünümü](docs/ekran-3-arduino-ide.png) | ![Kablolama ve devre analiz görünümü](docs/ekran-4-devre-analiz.png) |
 
 ## Özellikler
 
