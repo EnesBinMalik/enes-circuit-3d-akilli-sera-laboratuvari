@@ -14,13 +14,13 @@ Arduino Mega tabanlı akıllı sera devresini 3D ortamda inceleyen, devre analiz
 
 ## Oyun / Uygulama Görselleri
 
-| Genel laboratuvar görünümü | Sera ortamı ve simülasyon paneli |
+| Genel laboratuvar görünümü | Sera simülasyonu ve ortam paneli |
 |---|---|
-| ![Genel laboratuvar görünümü](docs/ekran-1-genel.png) | ![Sera ortamı ve simülasyon paneli](docs/ekran-2-simulasyon.png) |
+| ![Genel laboratuvar görünümü](docs/ekran-1-genel.png) | ![Sera simülasyonu ve ortam paneli](docs/ekran-2-simulasyon.png) |
 
-| Arduino IDE ve seri port görünümü | Kablolama ve devre analiz görünümü |
+| Arduino IDE ve seri port | Kablolama ve devre analizi |
 |---|---|
-| ![Arduino IDE ve seri port görünümü](docs/ekran-3-arduino-ide.png) | ![Kablolama ve devre analiz görünümü](docs/ekran-4-devre-analiz.png) |
+| ![Arduino IDE ve seri port](docs/ekran-3-arduino-ide.png) | ![Kablolama ve devre analizi](docs/ekran-4-devre-analiz.png) |
 
 ## Özellikler
 
