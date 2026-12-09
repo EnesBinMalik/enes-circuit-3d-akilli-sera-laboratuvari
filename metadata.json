@@ -1,0 +1,7 @@
+{
+  "name": "Enes-Circuit 3D: Akıllı Sera Otomasyon Laboratuvarı",
+  "description": "Arduino Mega tabanlı akıllı sera devresini 3D ortamda inceleyen, devre analizi ve fizik simülasyonu sunan eğitim laboratuvarı.",
+  "author": "Enes Ozturk",
+  "version": "1.0.0",
+  "private": true
+}
